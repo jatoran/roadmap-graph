@@ -1,0 +1,15 @@
+{
+  "id": "W07",
+  "kind": "work",
+  "title": "Home page",
+  "lane": "launch",
+  "status": "planned",
+  "summary": "What it does, with screenshots.",
+  "done_when": "The page is live and links to the sign-up.",
+  "needs": [
+    "A01",
+    "W02"
+  ],
+  "created_on": "2026-12-16",
+  "updated_on": "2026-12-16"
+}

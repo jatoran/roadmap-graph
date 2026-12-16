@@ -1,0 +1,62 @@
+{
+  "schema": "roadmap-graph:1",
+  "title": "Recipe app launch",
+  "timezone": "UTC",
+  "refs_root": "..",
+  "prefixes": {
+    "W": {
+      "title": "work",
+      "kinds": [
+        "work"
+      ]
+    },
+    "A": {
+      "title": "asks: someone else must act",
+      "kinds": [
+        "ask"
+      ]
+    },
+    "Q": {
+      "title": "decisions",
+      "kinds": [
+        "decision"
+      ]
+    },
+    "M": {
+      "title": "milestones",
+      "kinds": [
+        "milestone"
+      ]
+    },
+    "R": {
+      "title": "recurring items",
+      "kinds": [
+        "recurring"
+      ]
+    }
+  },
+  "lanes": [
+    {
+      "key": "app",
+      "title": "The app",
+      "summary": "What people use."
+    },
+    {
+      "key": "infra",
+      "title": "Hosting",
+      "summary": "Where it runs."
+    },
+    {
+      "key": "launch",
+      "title": "Launch",
+      "summary": "Getting it in front of people."
+    }
+  ],
+  "families": {},
+  "tags": {},
+  "parties": {
+    "owner": "dana",
+    "dana": "Builds the app and decides.",
+    "sam": "The designer."
+  }
+}

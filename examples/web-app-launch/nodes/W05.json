@@ -1,0 +1,22 @@
+{
+  "id": "W05",
+  "kind": "work",
+  "title": "Nightly backups",
+  "lane": "infra",
+  "status": "planned",
+  "summary": "Copies of the database on another machine.",
+  "done_when": "A restore from last night's copy works.",
+  "needs": [
+    "W04"
+  ],
+  "when": [
+    {
+      "decision": "Q01",
+      "is": [
+        "server"
+      ]
+    }
+  ],
+  "created_on": "2026-12-16",
+  "updated_on": "2026-12-16"
+}

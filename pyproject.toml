@@ -1,0 +1,21 @@
+[project]
+name = "roadmap-graph"
+dynamic = ["version"]
+description = "A command-line tool that keeps a project plan as a dependency graph in plain files, for coding agents to read and edit and people to look at."
+readme = "README.md"
+requires-python = ">=3.10"
+# Zone data for zoneinfo on Windows, which has no system time-zone database.
+dependencies = ["tzdata; sys_platform == 'win32'"]
+
+[project.scripts]
+roadmap = "roadmap_graph.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.version]
+path = "src/roadmap_graph/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/roadmap_graph"]

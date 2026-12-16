@@ -1,0 +1,14 @@
+{
+  "id": "W03",
+  "kind": "work",
+  "title": "Accounts and sync",
+  "lane": "app",
+  "status": "planned",
+  "summary": "The same recipes on a phone and a laptop.",
+  "done_when": "A recipe saved on one device shows up on the other.",
+  "needs": [
+    "Q01"
+  ],
+  "created_on": "2026-12-16",
+  "updated_on": "2026-12-16"
+}

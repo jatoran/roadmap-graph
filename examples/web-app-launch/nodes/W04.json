@@ -1,0 +1,19 @@
+{
+  "id": "W04",
+  "kind": "work",
+  "title": "Set up the server",
+  "lane": "infra",
+  "status": "planned",
+  "summary": "Provision it, with HTTPS and a firewall.",
+  "done_when": "The app answers over HTTPS from outside.",
+  "when": [
+    {
+      "decision": "Q01",
+      "is": [
+        "server"
+      ]
+    }
+  ],
+  "created_on": "2026-12-16",
+  "updated_on": "2026-12-16"
+}

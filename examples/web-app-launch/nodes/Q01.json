@@ -1,0 +1,22 @@
+{
+  "id": "Q01",
+  "kind": "decision",
+  "title": "Where does it run?",
+  "lane": "infra",
+  "status": "open",
+  "summary": "Sync needs a server either way.",
+  "question": "Rent a server, or use a managed platform?",
+  "options": [
+    {
+      "key": "server",
+      "label": "Rent a server"
+    },
+    {
+      "key": "managed",
+      "label": "Use a managed platform"
+    }
+  ],
+  "decided_by": "dana",
+  "created_on": "2026-12-16",
+  "updated_on": "2026-12-16"
+}

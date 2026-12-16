@@ -1,0 +1,15 @@
+{
+  "id": "W01",
+  "kind": "work",
+  "title": "Recipe import from a URL",
+  "lane": "app",
+  "status": "done",
+  "summary": "Paste a link, get a clean recipe.",
+  "done_when": "Ten recipe sites import correctly in the tests.",
+  "done": {
+    "on": "2026-12-14",
+    "evidence": "tests/test_import.py"
+  },
+  "created_on": "2026-12-16",
+  "updated_on": "2026-12-16"
+}

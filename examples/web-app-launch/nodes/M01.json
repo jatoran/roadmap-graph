@@ -1,0 +1,14 @@
+{
+  "id": "M01",
+  "kind": "milestone",
+  "title": "Public launch",
+  "lane": "launch",
+  "priority": "P1",
+  "summary": "Anyone can sign up.",
+  "needs": [
+    "W07",
+    "W08"
+  ],
+  "created_on": "2026-12-16",
+  "updated_on": "2026-12-16"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "A01",
+  "kind": "ask",
+  "title": "Sam: a logo and an app icon",
+  "lane": "launch",
+  "status": "active",
+  "who": "sam",
+  "summary": "Needed for the home page and the store listing.",
+  "done_when": "SVG files are in the repository.",
+  "sent_on": "2026-12-16",
+  "created_on": "2026-12-16",
+  "updated_on": "2026-12-16"
+}

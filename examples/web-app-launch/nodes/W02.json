@@ -1,0 +1,14 @@
+{
+  "id": "W02",
+  "kind": "work",
+  "title": "Shopping list",
+  "lane": "app",
+  "status": "active",
+  "summary": "Add a recipe's ingredients to one list.",
+  "done_when": "Two recipes merge into one list with quantities added up.",
+  "needs": [
+    "W01"
+  ],
+  "created_on": "2026-12-16",
+  "updated_on": "2026-12-16"
+}

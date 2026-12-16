@@ -1,0 +1,15 @@
+{
+  "id": "W08",
+  "kind": "work",
+  "title": "Invite twenty testers",
+  "lane": "launch",
+  "status": "planned",
+  "summary": "Friends and people from the cooking forum.",
+  "done_when": "Ten of them saved a second recipe.",
+  "needs": [
+    "W02",
+    "W03"
+  ],
+  "created_on": "2026-12-16",
+  "updated_on": "2026-12-16"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roadmap"
+  short_description: "Read, update and start dependency-graph roadmaps; see every registered roadmap"
+  default_prompt: "Use $roadmap to show what is next on this project's roadmap and record what was just finished."
